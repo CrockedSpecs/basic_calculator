@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div id="main-container">
+        <h1>Basic Calculator</h1>
+
+        <input type="text" id="number1" placeholder="Enter first number">
+
+        <button onclick="calculate('+')">+</button>
+        <button onclick="calculate('-')">-</button>
+        <button onclick="calculate('*')">*</button>
+        <button onclick="calculate('/')">/</button>
+
+        <input type="text" id="number2" placeholder="Enter second number">
+
+        <div id="output"></div>
+
+        <img id="math-image" src="" alt="Math Image" width="200">
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
